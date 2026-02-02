@@ -2,8 +2,7 @@ import React, { useState, useMemo } from 'react'
 import { 
   Users, 
   ChevronRight, 
-  Plus, 
-  Bell, 
+  Bell,
   Briefcase,
   Check, 
   ArrowLeft,
