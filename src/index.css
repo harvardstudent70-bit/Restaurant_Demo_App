@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-body antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+@layer components {
+  .glass-effect {
+    @apply bg-pub-card/60 backdrop-blur-md border border-pub-copper/20;
+  }
+  
+  .card-pub {
+    @apply bg-pub-card rounded-2xl shadow-xl border border-pub-copper/20;
+  }
+  
+  .btn-primary {
+    @apply bg-gradient-to-r from-pub-copper to-pub-brick text-white font-bold py-3 px-6 rounded-xl 
+           shadow-lg hover:shadow-2xl transform hover:scale-105 transition-all duration-300 active:scale-95;
+  }
+  
+  .btn-secondary {
+    @apply bg-pub-surface text-pub-cream border-2 border-pub-copper/40 font-semibold py-3 px-6 rounded-xl
+           hover:bg-pub-copper hover:border-pub-copper transition-all duration-300;
+  }
+}
+
+@layer utilities {
+  .text-shadow {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+  }
+  
+  .glow {
+    box-shadow: 0 0 20px rgba(184, 115, 51, 0.4);
+  }
+}
